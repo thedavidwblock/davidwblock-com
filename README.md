@@ -11,13 +11,18 @@ npm.cmd run dev
 
 Open `http://localhost:5173`.
 
-## Production Build
+## Production Build & GitHub Pages Deployment
 
 ```powershell
 npm.cmd run build
 ```
 
-Static production files are generated in `dist/`, ready to deploy to **Cloudflare Pages**, **Vercel**, or **Netlify** and connect to `DavidWBlock.com`.
+Pushing to `main` automatically triggers `.github/workflows/deploy.yml` to build and deploy `dist/` to **GitHub Pages** for `davidwblock.com` (via `public/CNAME` and automatic `404.html` SPA routing).
+
+### DNS Records for `davidwblock.com` (GitHub Pages)
+Replace Framer's old DNS records at your registrar with:
+- **A records** (`@`): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- **CNAME record** (`www`): `thedavidwblock.github.io`
 
 ## Adding More Photography (Instagram Export or Drive Originals)
 
