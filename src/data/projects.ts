@@ -22,6 +22,7 @@ export interface Project {
   images: string[];
   captions?: string[];
   videos: string[];
+  localVideos?: string[];
   artstationUrl?: string;
   externalVideoNote?: string;
 }
@@ -74,6 +75,22 @@ export const PROJECTS: Project[] = [
     cover: '/media/projects/darlinx/cover-yt.jpg',
     images: [],
     videos: ['https://www.youtube-nocookie.com/embed/FhASZf3vxRY?rel=0'],
+  },
+  {
+    slug: 'silicone-creature-animatronic',
+    title: 'Silicone Creature Animatronic',
+    subtitle: 'Cast Silicone Skin, Multi-Axis Servo Rig & Bottango Motion Control',
+    pillars: ['physical'],
+    category: 'Sculpture & Fabrication',
+    collection: 'Animatronics & Practical FX',
+    featured: true,
+    description:
+      'Custom-sculpted and cast translucent silicone creature head mounted on a multi-axis servo neck and articulated jaw mechanism, driven by Arduino hardware and real-time Bottango animation curves for expressive practical-FX movement.',
+    tools: ['Silicone Casting', 'Animatronics', 'Arduino', 'Bottango', 'Servo Mechanics'],
+    cover: null,
+    images: [],
+    videos: [],
+    localVideos: ['/media/projects/silicone-creature-animatronic/animatronic-head.mp4'],
   },
   {
     slug: 'megamoon',

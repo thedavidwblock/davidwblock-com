@@ -7,21 +7,33 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project }: ProjectCardProps) {
+  const totalVideos = project.videos.length + (project.localVideos?.length || 0);
+
   return (
     <Link to={`/project/${project.slug}`} className="project-card">
       <div className="project-card-media">
-        {project.cover && (
+        {project.cover ? (
           <img src={project.cover} alt={project.title} loading="lazy" />
-        )}
+        ) : project.localVideos && project.localVideos.length > 0 ? (
+          <video
+            src={project.localVideos[0]}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-label={project.title}
+          />
+        ) : null}
         <div className="project-card-badges">
           {project.images.length > 0 && (
             <span className="media-badge">
               <Images size={12} /> {project.images.length}
             </span>
           )}
-          {(project.videos.length > 0 || project.externalVideoNote) && (
+          {(totalVideos > 0 || project.externalVideoNote) && (
             <span className="media-badge video">
-              <Play size={12} /> {project.videos.length > 0 ? `${project.videos.length} VID` : 'CLIP'}
+              <Play size={12} /> {totalVideos > 0 ? `${totalVideos} VID` : 'CLIP'}
             </span>
           )}
         </div>

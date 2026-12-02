@@ -55,7 +55,7 @@ export function PhysicalPage() {
           </Link>
         )}
 
-        <div className="projects-grid">
+        <div className="projects-grid two-col">
           {restProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
           ))}

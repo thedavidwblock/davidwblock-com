@@ -75,6 +75,16 @@ export function ProjectDetailPage() {
         </div>
       </header>
 
+      {project.localVideos && project.localVideos.length > 0 && (
+        <section className="video-stack" aria-label="Project Video Clips">
+          {project.localVideos.map((videoSrc) => (
+            <div key={videoSrc} className="local-video-frame">
+              <video src={videoSrc} controls playsInline loop preload="metadata" />
+            </div>
+          ))}
+        </section>
+      )}
+
       {project.videos.length > 0 && (
         <section className="video-stack" aria-label="Project Videos">
           {project.videos.map((videoUrl, idx) => (
