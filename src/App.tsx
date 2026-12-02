@@ -9,9 +9,9 @@ import { PhotoPage } from './pages/PhotoPage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
 import { AboutPage } from './pages/AboutPage';
 
-export function App() {
+export function AppLayout() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <div className="app-shell">
         <Navbar />
@@ -28,6 +28,14 @@ export function App() {
         </main>
         <Footer />
       </div>
+    </>
+  );
+}
+
+export function App() {
+  return (
+    <BrowserRouter>
+      <AppLayout />
     </BrowserRouter>
   );
 }
