@@ -25,7 +25,7 @@ const PILLARS = [
     image: '/media/banners/physical.png',
     count: `${PHYSICAL_COUNT} Installations & Builds`,
     description:
-      'Monumental museum sculptures, Mercer Labs & Roy Nachum installations, sculptural media furniture, and pioneering Google Cardboard VR hardware experiences.',
+      'Monumental Mercer Labs sculptures, custom AI-driven animatronic robotics (DarlinX), sculptural media installations, and pioneering Google Cardboard VR.',
     cta: 'Explore Physical',
   },
   {

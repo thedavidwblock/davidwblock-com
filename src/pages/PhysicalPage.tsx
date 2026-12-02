@@ -10,13 +10,13 @@ export function PhysicalPage() {
   return (
     <div className="container">
       <header className="page-header">
-        <div className="section-kicker">Installations · Sculpture · Spatial Hardware</div>
+        <div className="section-kicker">Installations · Animatronics · Sculpture · Hardware</div>
         <h1 className="page-title">Physical</h1>
         <p className="page-lead">
-          Museum-scale physical installations, cast &amp; 3D-printed sculpture fabrication,
-          sculptural media furniture, and hands-on spatial hardware—including Mercer Labs NYC,
-          Roy Nachum special projects, and one of the very first Google Cardboard VR apps listed
-          in the App Store.
+          Museum-scale physical installations, custom AI-driven animatronic robotics, cast &amp;
+          3D-printed sculpture fabrication, sculptural media furniture, and hands-on spatial
+          hardware—spanning Mercer Labs NYC, DarlinX, Roy Nachum special projects, and one of the
+          very first Google Cardboard VR apps listed in the App Store.
         </p>
       </header>
 
@@ -55,7 +55,7 @@ export function PhysicalPage() {
           </Link>
         )}
 
-        <div className="projects-grid two-col">
+        <div className="projects-grid">
           {restProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
           ))}

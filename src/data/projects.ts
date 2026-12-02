@@ -61,6 +61,21 @@ export const PROJECTS: Project[] = [
     artstationUrl: 'https://www.artstation.com/artwork/1NQlBe',
   },
   {
+    slug: 'darlinx',
+    title: 'DarlinX — Animatronic Robotics & AI',
+    subtitle: 'Dual-Mega Animatronic Head Rig, CNC Eye Gimbal & Local AI Studio',
+    pillars: ['physical'],
+    category: 'Sculpture & Fabrication',
+    collection: 'Animatronics & Creative Tech',
+    featured: true,
+    description:
+      'Custom physical animatronic head and torso rig driven by DarlinX Studio—a local-first robotics control suite built for Dual Arduino Mega 2560 controllers, CNC-machined 24mm eye gimbal mechanics, 3-servo differential neck mixing, real-time 50Hz audio lip-sync (MouthControl), autonomous idle life layers, and a 100% local AI chatbot triggering live physical gestures.',
+    tools: ['Animatronics', 'Arduino Mega 2560', 'CNC / CAD', 'Python / Web UI', 'Local AI Lip-Sync'],
+    cover: '/media/projects/darlinx/cover-yt.jpg',
+    images: [],
+    videos: ['https://www.youtube-nocookie.com/embed/FhASZf3vxRY?rel=0'],
+  },
+  {
     slug: 'megamoon',
     title: 'Megamoon',
     subtitle: 'Monumental Golden Figures & Unreal Cinematic Sequences',
