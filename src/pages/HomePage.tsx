@@ -57,7 +57,7 @@ const FEATURED_HIGHLIGHTS = [
     to: '/project/san-antonio-waterworks',
     tag: 'Digital · IMG Studio',
     title: 'San Antonio Waterworks',
-    image: '/media/banners/digital.png',
+    image: '/media/projects/san-antonio-waterworks/01.webp',
   },
   {
     to: '/photo?category=Live+Music',

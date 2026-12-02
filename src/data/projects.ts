@@ -103,17 +103,16 @@ export const PROJECTS: Project[] = [
   {
     slug: 'san-antonio-waterworks',
     title: 'San Antonio Waterworks',
-    subtitle: 'Photorealistic Wetland & Bridge Environment in Unreal',
+    subtitle: 'Nighttime River Walk Courtyard & Lotería Environment in Unreal',
     pillars: ['digital'],
     category: 'Unreal & Environments',
     collection: 'IMG Studio',
     featured: true,
     description:
-      'Real-time photorealistic marshland, standing water, weathered roadway, and distant truss bridge environment crafted in Unreal Engine for IMG Studio.',
+      'Atmospheric San Antonio River Walk courtyard crafted in Unreal Engine for IMG Studio—featuring cobblestone masonry, a stone footbridge, warm urban night lighting, cypress trees, and close-up prop work including woven sarapes and Lotería tables.',
     tools: ['Unreal Engine', 'Megascans', 'Environment Design', 'Lighting'],
-    cover: '/media/banners/digital.png',
+    cover: '/media/projects/san-antonio-waterworks/01.webp',
     images: [
-      '/media/banners/digital.png',
       '/media/projects/san-antonio-waterworks/01.webp',
       '/media/projects/san-antonio-waterworks/02.webp',
       '/media/projects/san-antonio-waterworks/03.webp',
@@ -354,10 +353,11 @@ export const PROJECTS: Project[] = [
     category: 'Unreal & Environments',
     collection: 'FruitCityExcape',
     description:
-      'Atmospheric environment stills from an original solo Unreal Engine game project blending coastal infrastructure, overgrown terrain, and moody lighting.',
+      'Atmospheric environment stills from an original solo Unreal Engine game project blending coastal wetlands, weathered roadways, distant bridges, and moody lighting.',
     tools: ['Unreal Engine', 'Level Design', 'Megascans', 'Lighting'],
-    cover: '/media/projects/fruitcityexcape-development/01.jpg',
+    cover: '/media/banners/digital.png',
     images: [
+      '/media/banners/digital.png',
       '/media/projects/fruitcityexcape-development/01.jpg',
       '/media/projects/fruitcityexcape-development/02.jpg',
       '/media/projects/fruitcityexcape-development/03.jpg',
