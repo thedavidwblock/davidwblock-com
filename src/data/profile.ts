@@ -22,7 +22,7 @@ export const PROFILE = {
   headline: 'Old dog with new tricks.',
   location: 'Orange, Texas · Remote & On-Site Worldwide',
   email: 'thedavidwblock@gmail.com',
-  avatar: '/media/brand/david-avatar.jpg',
+  avatar: '/media/brand/david-avatar-2026.jpg',
   logoDarkBg: '/media/brand/blockhead-logo.png',
   bannerLightBg: '/media/brand/blockhead-banner-light.jpg',
   summary:

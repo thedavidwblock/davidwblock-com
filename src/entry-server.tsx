@@ -46,7 +46,7 @@ export function getRoutes(): RouteMeta[] {
       path: '/about',
       title: 'About & Contact — David W Block (BLOCKHEAD)',
       description: `${PROFILE.summary} Contact: ${PROFILE.email}`,
-      ogImage: `${SITE_URL}/media/brand/david-avatar.jpg`,
+      ogImage: `${SITE_URL}/media/brand/david-avatar-2026.jpg`,
     },
   ];
 
