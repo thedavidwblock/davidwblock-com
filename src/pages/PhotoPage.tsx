@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { PHOTO_CATEGORIES, PHOTOS, type PhotoCategory } from '../data/photos';
 import { PROFILE } from '../data/profile';
 import { Lightbox, type LightboxSlide } from '../components/Lightbox';
+import { RosterSection } from '../components/RosterSection';
 
 export function PhotoPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -107,23 +108,7 @@ export function PhotoPage() {
         ))}
       </div>
 
-      <section className="section-block" style={{ borderTop: '1px solid var(--border)', borderBottom: 0 }}>
-        <div className="section-header">
-          <div>
-            <div className="section-kicker">88MilesWest Archive · 26,000+ Frames</div>
-            <h2 className="section-title">Selected Artists &amp; Events Photographed</h2>
-          </div>
-          <span className="media-badge">{PROFILE.notableArtistsPhotographed.length}+ Named Acts · 200+ Live Shows</span>
-        </div>
-        <div className="roster-wall">
-          {PROFILE.notableArtistsPhotographed.map((artist) => (
-            <span key={artist} className="roster-item">
-              {artist}
-            </span>
-          ))}
-          <span className="roster-item roster-more">+ 100s More Touring Acts</span>
-        </div>
-      </section>
+      <RosterSection compactBorder />
 
       {lightboxIndex !== null && (
         <Lightbox

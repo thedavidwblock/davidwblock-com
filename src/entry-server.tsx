@@ -18,7 +18,7 @@ export function getRoutes(): RouteMeta[] {
   const baseRoutes: RouteMeta[] = [
     {
       path: '/',
-      title: 'David W Block — Creative Technologist, 3D Artist & Photographer',
+      title: 'David W. Block — Senior Creative Technologist, AI Evaluation & 3D Technical Artist',
       description: PROFILE.summary,
       ogImage: `${SITE_URL}/media/banners/digital.png`,
     },

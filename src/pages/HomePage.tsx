@@ -100,11 +100,13 @@ export function HomePage() {
 
           <div className="credits-bar">
             <span className="credits-label">Selected Credits</span>
-            {PROFILE.marqueeCredits.map((credit) => (
-              <span key={credit} className="credit-pill">
-                {credit}
-              </span>
-            ))}
+            <ul className="inline-pill-list">
+              {PROFILE.marqueeCredits.map((credit) => (
+                <li key={credit} className="credit-pill">
+                  {credit}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

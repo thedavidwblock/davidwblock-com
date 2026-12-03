@@ -1119,10 +1119,13 @@ button {
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
 }
 
 .capability-card h3 {
-  margin: 0 0 0.55rem;
+  margin: 0;
   font-size: 1.15rem;
 }
 
@@ -1133,16 +1136,171 @@ button {
   font-size: 0.95rem;
 }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
+.capability-link {
+  margin-top: auto;
+  padding-top: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  transition: gap 0.2s ease, opacity 0.2s ease;
 }
 
-@media (max-width: 900px) {
-  .skills-grid {
+.capability-link:hover {
+  gap: 0.65rem;
+  opacity: 0.9;
+}
+
+.inline-pill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.65rem;
+}
+
+/* ==================== RESUME TIMELINE ==================== */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.timeline-card {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+@media (max-width: 760px) {
+  .timeline-card {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+}
+
+.timeline-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.timeline-period {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.timeline-location {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-dim);
+}
+
+.timeline-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.timeline-org {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.timeline-role {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+
+.timeline-bullets {
+  margin: 0.55rem 0 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.94rem;
+  line-height: 1.58;
+}
+
+.milestones-block {
+  margin-top: 2rem;
+}
+
+.milestones-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+@media (max-width: 960px) {
+  .milestones-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.milestone-card {
+  padding: 1.35rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.milestone-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.milestone-role {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.milestone-summary {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.edu-awards-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 1.15rem;
+}
+
+@media (max-width: 820px) {
+  .edu-awards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
 }
 
 .skill-group {
@@ -1162,6 +1320,9 @@ button {
 }
 
 .skill-tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -1175,7 +1336,58 @@ button {
   background: rgba(255, 255, 255, 0.03);
 }
 
+.roster-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.roster-group-card {
+  padding: 1.45rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+
+.roster-group-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.roster-group-sub {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.roster-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  transition: background-color 0.2s ease;
+}
+
+.roster-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
 .roster-wall {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 0.65rem;
@@ -1410,4 +1622,59 @@ button {
 
 .footer-link:hover {
   color: var(--text);
+}
+
+/* ==================== PRINT RESUME STYLES ==================== */
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .navbar,
+  .footer,
+  .print-hide,
+  .roster-toggle-btn {
+    display: none !important;
+  }
+  .app-main {
+    padding-top: 0 !important;
+  }
+  .about-hero,
+  .section-block,
+  .timeline-card,
+  .capability-card,
+  .milestone-card,
+  .skill-group,
+  .roster-group-card,
+  .avatar-frame {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border-color: #d4d4d8 !important;
+    break-inside: avoid;
+  }
+  .section-kicker,
+  .timeline-period,
+  .skill-group-title {
+    color: #111111 !important;
+  }
+  .page-lead,
+  .detail-description,
+  .timeline-bullets,
+  .capability-card p,
+  .milestone-summary,
+  .roster-group-sub,
+  .timeline-org,
+  .timeline-location,
+  .avatar-meta-loc {
+    color: #333333 !important;
+  }
+  .credit-pill,
+  .skill-tag,
+  .roster-item,
+  .media-badge {
+    background: #f4f4f5 !important;
+    color: #111111 !important;
+    border-color: #d4d4d8 !important;
+  }
 }
