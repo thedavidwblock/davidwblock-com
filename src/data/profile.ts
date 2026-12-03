@@ -26,9 +26,9 @@ export const PROFILE = {
   logoDarkBg: '/media/brand/blockhead-logo.png',
   bannerLightBg: '/media/brand/blockhead-banner-light.jpg',
   summary:
-    'Multidisciplinary Senior Creative Technologist and 3D Technical Artist with 33+ years spanning software/web engineering, real-time Unreal Engine 5 environments, generative AI pipelines, physical museum installations, animatronics, and award-winning photojournalism.',
+    'Multidisciplinary Senior Creative Technologist and 3D Technical Artist with 33+ years spanning software/web engineering, real-time Unreal Engine (4.18–5.9) environments, generative AI pipelines, physical museum installations, animatronics, and award-winning photojournalism.',
   aboutLead:
-    'With 33+ years across software engineering, real-time 3D/VFX, mechatronics, and live press photography, I ship production systems from concept to steel and silicon—interactive UE5 worlds, 16-ft museum & animatronic builds, local AI & generative pipelines, rigorous AI model evaluation rubrics, and 26,000+ frames of national-award-winning photography.',
+    'With 33+ years across software engineering, real-time 3D/VFX, mechatronics, and live press photography, I ship production systems from concept to steel and silicon—interactive Unreal Engine (4.18–5.9) worlds, 16-ft museum & animatronic builds, local AI & generative pipelines, rigorous AI model evaluation rubrics, and 26,000+ frames of national-award-winning photography.',
   photographyNote:
     'Selected live music, arena touring, combat sports, stage performance, and red-carpet editorial frames—from co-founding 88MilesWest (2008–2020), spanning 26,000+ frames across 200+ live productions, ranked #2 Concert Photographer in Houston, and awarded National Newspaper Association Best Photo Essay.',
   marqueeCredits: [
@@ -50,9 +50,9 @@ export const PROFILE = {
   ],
   coreCapabilities: [
     {
-      title: 'Real-Time 3D, Unreal Engine 5 & Spatial Media',
+      title: 'Real-Time 3D, Unreal Engine (4.18–5.9) & Spatial Media',
       description:
-        'Photorealistic UE5 environments, MetaHuman/Audio2Face digital double prototyping, VR/AR sequences, hard-surface CAD, and 150,000+ asset generative pipelines.',
+        'Photorealistic Unreal Engine environments across UE4.18 through UE5.9, MetaHuman/Audio2Face digital double prototyping, VR/AR sequences, hard-surface CAD, and 150,000+ asset generative pipelines.',
       linkLabel: 'Explore Digital Work',
       to: '/digital',
     },
@@ -201,7 +201,7 @@ export const PROFILE = {
     {
       label: 'Real-Time 3D, CAD & Spatial Media',
       items: [
-        'Unreal Engine 5 (Blueprints / PCG / Niagara)',
+        'Unreal Engine (4.18 – 5.9 · Blueprints / PCG / Niagara)',
         'MetaHuman & Audio2Face / ACE',
         'Blender',
         'ZBrush',
