@@ -195,8 +195,8 @@ const CURATED_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'photo-43',
-    title: '(hed) p.e. — Megaphone',
-    subtitle: 'Crowd Silhouette & Stage Command',
+    title: 'Kottonmouth Kings',
+    subtitle: 'Megaphone & Crowd Silhouette · Live Stage',
     category: 'Live Music',
     src: '/media/photo/photo-43-AvBiymysmUA3jH2E2A8RVfG3BQ.png',
   },
@@ -312,8 +312,8 @@ const CURATED_PHOTOS: PhotoItem[] = [
   },
   {
     id: 'photo-30',
-    title: 'Doug Stanhope',
-    subtitle: 'High-Contrast Monochrome Backstage',
+    title: 'Billy Bob Thornton',
+    subtitle: 'High-Contrast Monochrome Stage Portrait',
     category: 'Editorial & Portraits',
     src: '/media/photo/photo-30-t2gK7BDaNsmsB8g1JcQJMpivqlQ.png',
     featured: true,
